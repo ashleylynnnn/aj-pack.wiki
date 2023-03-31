@@ -1,10 +1,17 @@
 [Rings of Ascension (Fabric) (by Focamacho)](https://www.curseforge.com/minecraft/mc-mods/fabric-rings-of-ascension)
+
 [Balm (Fabric Edition) (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/balm-fabric)
+
 [Blur (Fabric) (by Motschen)](https://www.curseforge.com/minecraft/mc-mods/blur-fabric)
+
 [Steve's Vanilla! [Fabric] (by YoWabbit)](https://www.curseforge.com/minecraft/mc-mods/steves-vanilla-fabric)
+
 [Sound Physics Remastered (by henkelmax)](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered)
+
 [Bewitchment Plus (by MrSterner_)](https://www.curseforge.com/minecraft/mc-mods/bewitchment-plus)
+
 [Enhanced Celestials(Fabric) - Blood Moons & Harvest Moons (by Corgi_Taco)](https://www.curseforge.com/minecraft/mc-mods/enhanced-celestials-fabric)
+
 [Wolves With Armor (by Draylar1)](https://www.curseforge.com/minecraft/mc-mods/wolves-with-armor)
 [Duckling (by Frogipher)](https://www.curseforge.com/minecraft/mc-mods/duckling)
 [MC Dungeons Artifacts (by chronos_sacaria)](https://www.curseforge.com/minecraft/mc-mods/mcdar)
